@@ -26,7 +26,7 @@
   c <- 0.1
   
   #Ecological Parameters
-  X <- 1000 #assume thre are 800 tons of shrimp
+  X <- 1000 #assume there are 800 tons of shrimp
   r <- 0.1
   K <- 1000
   
@@ -184,7 +184,8 @@ shock_X <- simulate(p=p, q=q, beta=beta, c=c, X=data1$X[100], r=r, K=K, shock_t=
                               which="X", shock=1 + (-16.5/100))
   
 p_X <- ggplot(data=shock_X,
-        mapping= aes(x=time, y=X_t))+
+        mapping= aes(x=time, y=X_mapping= aes(x=time, y=H_t))+
+
     geom_line() 
 
 p_H <- ggplot(data=shock_X,
